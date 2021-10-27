@@ -31,7 +31,7 @@ A package is available in the AUR [pulsemeeter-git](https://aur.archlinux.org/pa
 paru -S pulsemeeter-git
 ```
 
-### Any distro
+## Any distro
 Clone the repo and cd into it:
 ```sh
 git clone https://github.com/theRealCarneiro/pulsemeeter.git
