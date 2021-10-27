@@ -1,0 +1,46 @@
+# Installing Dependencies
+ - pip
+ - [setuptools](https://pypi.org/project/setuptools/) (installed automatically when installing app with pip)
+ - [pygobject](https://pypi.org/project/PyGObject/) (installed automatically when installing app with pip)
+ - [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/)
+ - [swh-plugins](https://github.com/swh/ladspa)
+
+[noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) has to be installed manually in most systems, there's a great tutorial on how to do it in the [wiki page](https://github.com/werman/noise-suppression-for-voice/wiki/Installation---Linux)
+
+## Arch/Manjaro
+All dependencies are pulled when downloading from the [AUR](https://aur.archlinux.org/packages/pulsemeeter-git)
+
+## Ubuntu (apt based)
+```sh
+sudo apt update
+sudo apt install python3-pip
+sudo apt install swh-plugins
+```
+
+## Fedora
+```sh
+sudo dnf update
+sudo dnf install python3-pip
+sudo dnf install ladspa-swh-plugins
+```
+
+# Installation
+## Arch/Manjaro
+A package is available in the AUR [pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git/). If you use an AUR helper:
+```sh
+paru -S pulsemeeter-git
+```
+
+### Any distro
+Clone the repo and cd into it:
+```sh
+git clone https://github.com/theRealCarneiro/pulsemeeter.git
+cd pulsemeeter
+sudo pip install .
+```
+
+#### Uninstall
+
+```sh
+sudo pip uninstall pulsemeeter
+```
