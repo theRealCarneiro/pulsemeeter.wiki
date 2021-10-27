@@ -39,7 +39,7 @@ cd pulsemeeter
 sudo pip install .
 ```
 
-#### Uninstall
+## Uninstall
 
 ```sh
 sudo pip uninstall pulsemeeter
