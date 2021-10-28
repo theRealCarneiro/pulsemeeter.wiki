@@ -1,5 +1,6 @@
 # Installing Dependencies
  - pip
+ - [appdirs](https://pypi.org/project/appdirs/) (installed automatically when installing app with pip)
  - [setuptools](https://pypi.org/project/setuptools/) (installed automatically when installing app with pip)
  - [pygobject](https://pypi.org/project/PyGObject/) (installed automatically when installing app with pip)
  - [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) (optional, but noise reduction will not work)
@@ -14,6 +15,7 @@ All dependencies are pulled when downloading from the [AUR](https://aur.archlinu
 ```sh
 sudo apt update
 sudo apt install python3-pip
+sudo apt install python3-appdirs
 sudo apt install swh-plugins
 ```
 
@@ -30,6 +32,9 @@ A package is available in the AUR [pulsemeeter-git](https://aur.archlinux.org/pa
 ```sh
 paru -S pulsemeeter-git
 ```
+
+## Ubuntu/Debian
+There's a .deb package available in the [releases](https://github.com/theRealCarneiro/pulsemeeter/releases)
 
 ## Any distro
 Clone the repo and cd into it:
