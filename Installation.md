@@ -40,9 +40,6 @@ A package is available in the AUR [pulsemeeter-git](https://aur.archlinux.org/pa
 paru -S pulsemeeter-git
 ```
 
-## Ubuntu/Debian
-There's a .deb package available in the [releases](https://github.com/theRealCarneiro/pulsemeeter/releases)
-
 ## Any distro
 ### Pypi
 A package is available for it in [pypi](https://pypi.org/project/pulsemeeter/)
