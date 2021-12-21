@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 - **[Requirements](#installing-dependencies)**
     - [Arch/Manjaro](#archmanjaro)
     - [Ubuntu (apt based)](#ubuntu-apt-based)
@@ -9,7 +9,7 @@
     - [Manual/Git install](#build-from-source)
 - **[Uninstall](#uninstall)**
 
-## Installing Dependencies
+# Installing Dependencies
  - pip
  - [appdirs](https://pypi.org/project/appdirs/) (installed automatically when installing app with pip)
  - [setuptools](https://pypi.org/project/setuptools/) (installed automatically when installing app with pip)
@@ -44,14 +44,14 @@ sudo dnf install python3-pip
 sudo dnf install ladspa-swh-plugins
 ```
 
-## Installation
+# Installation
 ### Arch/Manjaro
 A package is available in the AUR [pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git/). If you use an AUR helper:
 ```sh
 paru -S pulsemeeter-git
 ```
 
-### Any distro
+## Any distro
 ### Pypi
 A package is available for it in [pypi](https://pypi.org/project/pulsemeeter/)
 ```sh
