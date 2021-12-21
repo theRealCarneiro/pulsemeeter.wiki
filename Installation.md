@@ -1,4 +1,15 @@
-# Installing Dependencies
+## Table of Contents
+- **[Requirements](#installing-dependencies)**
+    - [Arch/Manjaro](#archmanjaro)
+    - [Ubuntu (apt based)](#ubuntu-apt-based)
+    - [Fedora](#fedora)
+- **[Installation](#installation)**
+    - [Arch](#arch-aur)
+    - [Pypi install](#pypi)
+    - [Manual/Git install](#build-from-source)
+- **[Uninstall](#uninstall)**
+
+## Installing Dependencies
  - pip
  - [appdirs](https://pypi.org/project/appdirs/) (installed automatically when installing app with pip)
  - [setuptools](https://pypi.org/project/setuptools/) (installed automatically when installing app with pip)
@@ -11,10 +22,10 @@
 
 [pulse-vumeter](https://github.com/theRealCarneiro/pulse-vumeter) tutorial on [README](https://github.com/theRealCarneiro/pulse-vumeter/blob/main/README.md)
 
-## Arch/Manjaro
+### Arch/Manjaro
 All dependencies are pulled when downloading from the [AUR](https://aur.archlinux.org/packages/pulsemeeter-git)
 
-## Ubuntu (apt based)
+### Ubuntu (apt based)
 [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) and [pulse-vumeter](https://github.com/theRealCarneiro/pulse-vumeter) must be built from source
 ```sh
 sudo apt update
@@ -23,7 +34,7 @@ sudo apt install python3-appdirs
 sudo apt install swh-plugins
 ```
 
-## Fedora
+### Fedora
 [pulse-vumeter](https://github.com/theRealCarneiro/pulse-vumeter) must be built from source
 ```sh
 sudo dnf update
@@ -33,14 +44,14 @@ sudo dnf install python3-pip
 sudo dnf install ladspa-swh-plugins
 ```
 
-# Installation
-## Arch/Manjaro
+## Installation
+### Arch/Manjaro
 A package is available in the AUR [pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git/). If you use an AUR helper:
 ```sh
 paru -S pulsemeeter-git
 ```
 
-## Any distro
+### Any distro
 ### Pypi
 A package is available for it in [pypi](https://pypi.org/project/pulsemeeter/)
 ```sh
