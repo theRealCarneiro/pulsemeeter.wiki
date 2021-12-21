@@ -4,7 +4,7 @@
     - [Ubuntu (apt based)](#ubuntu-apt-based)
     - [Fedora](#fedora)
 - **[Installation](#installation)**
-    - [Arch](#arch-aur)
+    - [Arch](#archmanjaro-1)
     - [Pypi install](#pypi)
     - [Manual/Git install](#build-from-source)
 - **[Uninstall](#uninstall)**
