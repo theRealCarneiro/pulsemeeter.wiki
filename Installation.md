@@ -31,8 +31,7 @@ All dependencies are pulled when downloading from the [AUR](https://aur.archlinu
 [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) and [pulse-vumeter](https://github.com/theRealCarneiro/pulse-vumeter) must be built from source
 ```sh
 sudo apt update
-sudo apt install python3-pip
-sudo apt install swh-plugins
+sudo apt install python3-pip libappindicator3-dev swh-plugins
 ```
 
 ## Fedora
@@ -40,9 +39,12 @@ sudo apt install swh-plugins
 ```sh
 sudo dnf update
 sudo dnf copr enable -y lkiesow/noise-suppression-for-voice
-sudo dnf install -y ladspa-realtime-noise-suppression-plugin
-sudo dnf install python3-pip
-sudo dnf install ladspa-swh-plugins
+sudo dnf install -y ladspa-realtime-noise-suppression-plugin python3-pip ladspa-swh-plugins
+```
+
+If you're using pulseaudio (pipewire users don't need to install this) you need to install pulseaudio-utils:
+```sh
+sudo dnf install pulseaudio-utils
 ```
 
 # Installation
