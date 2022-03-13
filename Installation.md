@@ -10,11 +10,19 @@
 - **[Uninstall](#uninstall)**
 
 # Installing Dependencies
-### Python dependencies
+
+### Dependencies
  - pip
- - [appdirs](https://pypi.org/project/appdirs/) (installed automatically when not building from source)
- - [setuptools](https://pypi.org/project/setuptools/) (installed automatically when not building from source)
- - [pygobject](https://pypi.org/project/PyGObject/) (installed automatically when not building from source)
+ - libappindicator3
+ - gobject-introspection-1.0
+ - libpulse
+
+### Python dependencies
+Pip will automatically install these dependencies for you 
+ - [pulsectl](https://pypi.org/project/pulsectl)
+ - [setuptools](https://pypi.org/project/setuptools/)
+ - [pygobject](https://pypi.org/project/PyGObject/)
+
 ### Optional dependencies
  - [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) (optional, but noise reduction will not work)
  - [swh-plugins](https://github.com/swh/ladspa) (optional, but equalizers will not work)
@@ -62,7 +70,6 @@ sudo pip install pulsemeeter
 ```sh
 git clone https://github.com/theRealCarneiro/pulsemeeter.git
 cd pulsemeeter
-pip install -r requirements.txt
 sudo pip install .
 ```
 
