@@ -41,6 +41,10 @@ All dependencies are pulled when downloading from the [AUR](https://aur.archlinu
 sudo apt update
 sudo apt install python3-pip swh-plugins libgirepository1.0-dev libpulse-dev libappindicator3-dev
 ```
+In some newer distrobutions you may have to install this package ([#66](https://github.com/theRealCarneiro/pulsemeeter/issues/66)):
+```sh
+sudo apt install gir1.2-appindicator3-0.1
+```
 
 ## Fedora
 [pulse-vumeter](https://github.com/theRealCarneiro/pulse-vumeter) must be built from source
