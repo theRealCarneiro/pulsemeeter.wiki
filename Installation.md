@@ -6,8 +6,8 @@
 - **[Installation](#installation)**
     - [Arch](#archmanjaro-1)
     - [Pypi install](#pypi)
-    - [Manual/Git install](#build-from-source)
-    - [nightly install](#build-from-nightly-source)
+    - [Manual/Git install](#Build-from-source)
+    - [nightly install](#Build-from-nightly-source)
 - **[Uninstall](#uninstall)**
 
 # Installing Dependencies
@@ -78,7 +78,7 @@ cd pulsemeeter
 sudo pip install .
 ```
 
-### build from nightly source
+### Build from nightly source
 
 ```diff
 - Warning: These are development versions and may include bugs!
