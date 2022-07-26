@@ -7,6 +7,7 @@
     - [Arch](#archmanjaro-1)
     - [Pypi install](#pypi)
     - [Manual/Git install](#build-from-source)
+    - [nightly install](#build-from-nightly-source)
 - **[Uninstall](#uninstall)**
 
 # Installing Dependencies
@@ -74,6 +75,19 @@ sudo pip install pulsemeeter
 ```sh
 git clone https://github.com/theRealCarneiro/pulsemeeter.git
 cd pulsemeeter
+sudo pip install .
+```
+
+### build from nightly source
+
+```diff
+- Warning: These are development versions and may include bugs!
+```
+
+```sh
+git clone https://github.com/theRealCarneiro/pulsemeeter.git
+cd pulsemeeter
+git checkout nightly
 sudo pip install .
 ```
 
