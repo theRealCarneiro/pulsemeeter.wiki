@@ -91,6 +91,36 @@ git checkout nightly
 sudo pip install .
 ```
 
+### Nightly installation/update script
+```diff
+- Warning: These are development versions and may include bugs!
+```
+
+You can use this script to easily maintain the nightly version. [Fl1tzi/pulsemeeter-nightly-script](https://github.com/Fl1tzi/pulsemeeter-nightly-script). 
+
+**You should not execute any file coming from curl blind without checking if it is coming from a genuine source and without knowing what the script does (downloading before executing would be the best)! Check out the source with this command:**
+
+`curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh | less`
+
+---
+
+#### Install/Update:
+
+`bash -c '. <(curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh)'`
+
+---
+
+#### Installing/Updating without sudo
+
+`bash -c '. <(curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh) no-sudo'`
+
+---
+
+#### Delete cache:
+
+`bash -c '. <(curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh) delete-cache'`
+
+
 ## Uninstall
 
 ```sh
