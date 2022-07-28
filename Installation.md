@@ -7,7 +7,8 @@
     - [Arch](#archmanjaro-1)
     - [Pypi install](#pypi)
     - [Manual/Git install](#Build-from-source)
-    - [nightly install](#Build-from-nightly-source)
+    - [Manual nightly installation](#Build-from-nightly-source)
+    - [Nightly download and update script](#Nightly-installationupdate-script)
 - **[Uninstall](#uninstall)**
 
 # Installing Dependencies
