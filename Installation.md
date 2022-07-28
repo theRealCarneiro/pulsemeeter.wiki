@@ -101,25 +101,25 @@ You can use this script to easily maintain the nightly version. [Fl1tzi/pulsemee
 
 **You should not execute any file coming from curl blind without checking if it is coming from a genuine source and without knowing what the script does (downloading before executing would be the best)! Check out the source with this command:**
 
-`curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh | less`
+`curl -s https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh | less`
 
 ---
 
 #### Install/Update:
 
-`bash -c '. <(curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh)'`
+`bash -c '. <(curl -s https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh)'`
 
 ---
 
 #### Installing/Updating without sudo
 
-`bash -c '. <(curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh) no-sudo'`
+`bash -c '. <(curl -s https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh) no-sudo'`
 
 ---
 
 #### Delete cache:
 
-`bash -c '. <(curl -s -L https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh) delete-cache'`
+`bash -c '. <(curl -s https://raw.githubusercontent.com/Fl1tzi/pulsemeeter-nightly-script/main/script.sh) delete-cache'`
 
 
 ## Uninstall
