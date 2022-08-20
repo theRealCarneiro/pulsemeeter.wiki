@@ -37,7 +37,7 @@ Pip will automatically install these dependencies for you
 ## Arch/Manjaro
 All dependencies are pulled when downloading from the [AUR](https://aur.archlinux.org/packages/pulsemeeter-git)
 
-## Ubuntu (apt based)
+## Ubuntu/Linux Mint (apt based)
 [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) and [pulse-vumeter](https://github.com/theRealCarneiro/pulse-vumeter) must be built from source
 ```sh
 sudo apt update
