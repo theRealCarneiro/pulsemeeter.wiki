@@ -40,8 +40,19 @@ To update the `.po` files when there a changes in the code, specify the language
 python setup.py update_catalog -l pt_BR
 ```
 
+# Compiling and testing
 
-## 4. Submitting
+To compile the `.po` files just run:
+```sh
+python setup.py compile_catalog
+```
+
+To test it, copy the language directory to `$XDG_DATA_HOME/locale`:
+```sh
+cp -r locale/pt_BR $XDG_DATA_HOME/locale
+```
+
+# Submitting
 When contributing a translation, only submit the .po file.
 
 The `.mo file (compiled version) should not be committed — it will be generated automatically at build time. This keeps the repository clean and avoids merge conflicts in binary files.
