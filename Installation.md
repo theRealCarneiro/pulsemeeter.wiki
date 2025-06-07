@@ -43,7 +43,7 @@ All dependencies are pulled when downloading from the [AUR](https://aur.archlinu
 sudo apt update
 sudo apt install python3-pip swh-plugins libgirepository1.0-dev libpulse-dev libappindicator3-dev
 ```
-In some newer distrobutions you may have to install this package ([#66](https://github.com/theRealCarneiro/pulsemeeter/issues/66)):
+In some newer distributions you may have to install this package ([#66](https://github.com/theRealCarneiro/pulsemeeter/issues/66)):
 ```sh
 sudo apt install gir1.2-appindicator3-0.1
 ```
@@ -72,11 +72,36 @@ A package is available for it in [pypi](https://pypi.org/project/pulsemeeter/)
 sudo pip install pulsemeeter
 ```
 
-### Build from source
+Or use pipx for automatically managing the venv:
+```sh
+pipx install pulsemeeter
+```
+
+### Build from source (venv)
 ```sh
 git clone https://github.com/theRealCarneiro/pulsemeeter.git
 cd pulsemeeter
-sudo pip install .
+python -m venv .venv
+source .venv/bin/activate
+pip install .
+```
+
+### Build from source (pipx)
+```sh
+git clone https://github.com/theRealCarneiro/pulsemeeter.git
+cd pulsemeeter
+python -m venv .venv
+source .venv/bin/activate
+pipx install .
+```
+
+### Build from source using --break-system-packages (**NOT RECOMENDED**)
+Since pep 668, pip now doesn't allow users to manage their system packages, passing that responsibility to the Distro package manager.
+To go around that you have to pass `--break-system-packages` to pip (WARNING: like the name suggests, doing this might break your system):
+```sh
+git clone https://github.com/theRealCarneiro/pulsemeeter.git
+cd pulsemeeter
+sudo pip install . --break-system-packages
 ```
 
 ### Build from nightly source
@@ -89,7 +114,7 @@ sudo pip install .
 git clone https://github.com/theRealCarneiro/pulsemeeter.git
 cd pulsemeeter
 git checkout nightly
-sudo pip install .
+pip install .
 ```
 
 ### Nightly installation/update script
