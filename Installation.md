@@ -66,15 +66,17 @@ sudo dnf install pulseaudio-utils
 Two packages are available in the AUR [pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git/) and [pulsemeeter](https://aur.archlinux.org/packages/pulsemeeter/).
 
 ## Any distro
-### Pypi
-A package is available for it in [pypi](https://pypi.org/project/pulsemeeter/)
-```sh
-sudo pip install pulsemeeter
-```
 
-Or use pipx for automatically managing the venv:
+### Build zipapp from source (recommended for non technical users)
+A very straightforward way to install pulsemeeter is using the `makefile`, it builds a zip build of the application with most python dependencies already bundled:
 ```sh
-pipx install pulsemeeter
+git clone https://github.com/theRealCarneiro/pulsemeeter.git
+cd pulsemeeter
+sudo make install
+```
+To uninstall just run this on the source directory:
+```sh
+sudo make uninstall
 ```
 
 ### Build from source (venv)
@@ -102,6 +104,17 @@ To go around that you have to pass `--break-system-packages` to pip (WARNING: li
 git clone https://github.com/theRealCarneiro/pulsemeeter.git
 cd pulsemeeter
 sudo pip install . --break-system-packages
+```
+
+### Pypi
+A package is available for it in [pypi](https://pypi.org/project/pulsemeeter/)
+```sh
+sudo pip install pulsemeeter
+```
+
+Or use pipx for automatically managing the venv:
+```sh
+pipx install pulsemeeter
 ```
 
 ### Build from nightly source
