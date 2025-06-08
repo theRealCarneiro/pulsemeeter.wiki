@@ -5,8 +5,9 @@
     - [Fedora](#fedora)
 - **[Installation](#installation)**
     - [Arch](#archmanjaro-1)
-    - [Pypi install](#pypi)
+    - [Manual/Git zip install](#build-zipapp-from-source-recommended-for-non-technical-users)
     - [Manual/Git install](#Build-from-source)
+    - [Pypi install](#pypi)
     - [Manual nightly installation](#Build-from-nightly-source)
     - [Nightly download and update script](#Nightly-installationupdate-script)
 - **[Uninstall](#uninstall)**
