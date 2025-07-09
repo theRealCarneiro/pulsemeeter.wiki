@@ -29,7 +29,6 @@ Pip will automatically install these dependencies for you
 All dependencies are pulled when downloading from the [AUR](https://aur.archlinux.org/packages/pulsemeeter-git)
 
 ## Ubuntu/Linux Mint (apt based)
-[noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) and [pulse-vumeter](https://github.com/theRealCarneiro/pulse-vumeter) must be built from source
 ```sh
 sudo apt update
 sudo apt install python3-gi gir1.2-gtk-3.0 gir1.2-ayatanaappindicator3-0.1 python3-pydantic
