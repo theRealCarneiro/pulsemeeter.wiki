@@ -31,13 +31,13 @@ All dependencies are pulled when downloading from the [AUR](https://aur.archlinu
 ## Ubuntu/Linux Mint (apt based)
 ```sh
 sudo apt update
-sudo apt install gir1.2-gtk-3.0 gir1.2-ayatanaappindicator3-0.1 python3-pydantic python3-gi
+sudo apt install gir1.2-gtk-3.0 gir1.2-ayatanaappindicator3-0.1 python3-pydantic python3-gi python3-pip git 
 ```
 
 ## Fedora
 ```sh
 sudo dnf update
-sudo dnf install -y gtk3 ayatana-appindicator3 gobject-introspection python3-pydantic python3-gobject
+sudo dnf install -y gtk3 ayatana-appindicator3 gobject-introspection python3-pydantic python3-gobject python3-pip git
 ```
 
 # Installation
