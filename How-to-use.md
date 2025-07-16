@@ -1,33 +1,80 @@
-# Devices
+# PulseMeeter — Overview and Usage Guide
 
-### Hardware Inputs (hi[1...3])
-Hardware inputs are your real microphones, select them in the comboboxes.
+**PulseMeeter** is an audio routing and grouping tool for Linux, built on top of PulseAudio and PipeWire. It lets you create and control **virtual devices** called **groups** (this term is used here for clarity), which organize audio routing between hardware, applications, and each other.
 
-### Virtual Inputs (vi[1...3])
-Virtual inputs (virtual sinks) are virtual devices designed so you select them as your regular output devices in applications, you can use apps like [pavucontrtol](https://freedesktop.org/software/pulseaudio/pavucontrol/) (apt/dnf/pacman) to select the device that the application will use. You _**can change the name**_ of the device by clicking in the respective label.
+---
 
-### Hardware outputs (A[1...3])
-Hardware outputs are your real output devices (speakers, headphones), select them in the upper comboboxes, all audio routed here will be played on your device, so you can hear your hardware inputs and virtual outputs
+## ✨ Core Concept
 
-### Virtual outputs (B[1...3])
-Virtual outputs are virtual devices designed so that they will act like a microphone, so you can route audio from hardware inputs and virtual inputs here. You'll have to use virtual outputs instead of your regular hardware inputs
+PulseMeeter’s main idea is the use of **groups** — which are **virtual devices** you create dynamically to manage audio flow. These groups are the main building blocks of PulseMeeter’s routing graph.
 
-# Socket
-## Server
+> Additionally, PulseMeeter supports **hardware devices**, which are abstractions of physical inputs and outputs allowing limited control such as selecting channels. Hardware devices are **not groups**.
 
-## Client
+---
 
-# GUI
-## Buttons
+## 🔧 Device Types
 
-### A[1...3]
-When on, this will route the audio from the hardware/virtual input device to your real hardware output device. Right clicking this button will show a popover where you can change the loopback latency (be aware that really low latency will make your audio crackle)
+PulseMeeter handles four main device types:
 
-### B[1...3]
-When on, this will route the audio from the hardware/virtual input device to the virtual outputs. Right clicking this button will show a popover where you can change the loopback latency (be aware that really low latency will make your audio crackle)
+### 1. Hardware Inputs
 
-### Noise reduction
-When on, this will activate rnnoise noise supression algorithm for that hardware input source. Right clicking this button will show a popover where you can change the loopback latency and noise supression threshold.
+- Physical input devices like microphones or audio capture cards  
+- Allow channel selection and basic control  
+- These are **not groups**
 
-### EQ
-When on, this will activate equalization for that hardware/virtual output. Right clicking this button will show a popver where you can change the eq settings
+### 2. Hardware Outputs
+
+- Physical output devices like speakers or headphones  
+- Allow channel and port configuration  
+- These are **not groups**
+
+### 3. Virtual Inputs (group inputs)
+
+- Virtual devices that appear as **output devices** to the system  
+- Applications send audio to these  
+- These are the **groups** you create and control
+
+### 4. Virtual Outputs (group outputs)
+
+- Virtual devices that appear as **input devices** to the system (like virtual microphones)  
+- Applications receive audio from these  
+- Also **groups**
+
+---
+
+## 🔄 Routing Audio
+
+You can route audio freely between hardware devices and virtual devices (groups). Examples include:
+
+- Hardware microphone → Virtual Output (group output) → Application like OBS or Discord  
+- Noisetorch microphone → Virtual Output (group output) → Application like OBS or Discord  
+- Application audio → Virtual Input (group input) → Multiple hardware outputs simultaneously  
+- Hardware microphone → Hardware Output → Listen to microphone input on a hardware output  
+
+---
+
+## ⚙️ Options When Creating Devices or Groups
+
+- For **hardware devices**: select the physical device and choose active channels  
+- For **virtual devices** (groups): define channel maps (mono, stereo, 5.1, etc.)  
+- Configure port connections to route audio precisely (e.g., port 0 to ports 0–3)  
+- Dynamically create, connect, and manage groups and hardware devices
+
+---
+
+## 🎛 Application Routing
+
+PulseMeeter controls how applications see and use audio devices. It uses standard PulseAudio application output control, but unlike standard PulseAudio, apps only see the **virtual devices** (groups) you create.
+
+> This design enforces organized audio routing and grouping, preventing apps from connecting directly to hardware devices and encouraging the use of your custom routing graph.
+
+---
+
+## ✅ Example: Routing a Microphone to Discord and OBS
+
+1. Create a **hardware input** device for your physical microphone  
+2. Create two **virtual outputs (group outputs)**  
+3. Connect the hardware input’s ports to both group outputs  
+4. In Discord and OBS, select the group outputs as the microphone device
+
+---
