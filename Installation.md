@@ -14,6 +14,8 @@
     - [Pypi install](#pypi)
 - **[Uninstall](#uninstall)**
 
+---
+
 # Installing Dependencies
 
 ## Dependencies
@@ -49,6 +51,8 @@ sudo dnf update
 sudo dnf install -y gtk3 ayatana-appindicator3 gobject-introspection python3-pydantic python3-gobject python3-pip git
 ```
 
+---
+
 # Installation
 
 ## Distro packages
@@ -63,8 +67,6 @@ Some Linux distributions already provide Pulsemeeter as a package in their offic
 
 ## Arch/Manjaro
 Two packages are available in the AUR [pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git/) and [pulsemeeter](https://aur.archlinux.org/packages/pulsemeeter/).
-
-## Mageia
 
 ## Any distro
 
