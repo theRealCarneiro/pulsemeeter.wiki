@@ -1,9 +1,13 @@
 # Table of Contents
 - **[Requirements](#installing-dependencies)**
+    - [Dependencies](#dependencies)
+    - [Make dependencies](#make-dependencies)
+    - [Python dependencies](#python-dependencies)
     - [Arch/Manjaro](#archmanjaro)
     - [Ubuntu (apt based)](#ubuntu-apt-based)
     - [Fedora](#fedora)
 - **[Installation](#installation)**
+    - [Distro Packages](#distro-packages)
     - [Arch](#archmanjaro-1)
     - [Manual/Git zip install](#build-zipapp-from-source-recommended-for-non-technical-users)
     - [Manual/Git install](#Build-from-source)
@@ -12,13 +16,18 @@
 
 # Installing Dependencies
 
-### Dependencies
- - pip
- - libappindicator3
- - gobject-introspection-1.0
- - libpulse
+## Dependencies
+ - python3
+ - libayatana-appindicator3
+ - gobject-introspection
+ - pipewire-pulse
 
-### Python dependencies
+## Make Dependencies
+ - pip
+ - make
+ - git
+
+## Python dependencies
 Pip will automatically install these dependencies for you 
  - [pulsectl](https://pypi.org/project/pulsectl)
  - [pulsectl_asyncio](https://pypi.org/project/pulsectl_asyncio)
@@ -28,21 +37,34 @@ Pip will automatically install these dependencies for you
 ## Arch/Manjaro
 All dependencies are pulled when downloading from the [AUR](https://aur.archlinux.org/packages/pulsemeeter-git)
 
-## Ubuntu/Linux Mint (apt based)
+## Ubuntu/Linux Mint/Debian/Pop OS (apt based)
 ```sh
 sudo apt update
 sudo apt install gir1.2-gtk-3.0 gir1.2-ayatanaappindicator3-0.1 python3-pydantic python3-gi python3-pip git 
 ```
 
-## Fedora
+## Fedora (dnf based)
 ```sh
 sudo dnf update
 sudo dnf install -y gtk3 ayatana-appindicator3 gobject-introspection python3-pydantic python3-gobject python3-pip git
 ```
 
 # Installation
+
+## Distro packages
+Some Linux distributions already provide Pulsemeeter as a package in their official or community repositories:
+
+| Distro         | Package          |
+| -------------  | -------------    |
+| Arch (stable)  | [pulsemeeter](https://aur.archlinux.org/packages/pulsemeeter/)<br>[pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git) |
+| Mageia         | [pulsemeeter](https://madb.mageialinux-online.org/show?distribution=cauldron&architecture=x86_64&rpm=pulsemeeter&repo=&group=&page=) |
+| Nix            | [pulsemeeter](https://search.nixos.org/packages?channel=unstable&show=pulsemeeter&from=0&size=50&sort=relevance&type=packages&query=pulsemeeter) |
+
+
 ## Arch/Manjaro
 Two packages are available in the AUR [pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git/) and [pulsemeeter](https://aur.archlinux.org/packages/pulsemeeter/).
+
+## Mageia
 
 ## Any distro
 
