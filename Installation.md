@@ -54,11 +54,11 @@ sudo dnf install -y gtk3 ayatana-appindicator3 gobject-introspection python3-pyd
 ## Distro packages
 Some Linux distributions already provide Pulsemeeter as a package in their official or community repositories:
 
-| Distro         | Package          |
-| -------------  | -------------    |
-| Arch (stable)  | [pulsemeeter](https://aur.archlinux.org/packages/pulsemeeter/)<br>[pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git) |
-| Mageia         | [pulsemeeter](https://madb.mageialinux-online.org/show?distribution=cauldron&architecture=x86_64&rpm=pulsemeeter&repo=&group=&page=) |
-| Nix            | [pulsemeeter](https://search.nixos.org/packages?channel=unstable&show=pulsemeeter&from=0&size=50&sort=relevance&type=packages&query=pulsemeeter) |
+| Distro      | Package                                                                                                          |
+|-------------|------------------------------------------------------------------------------------------------------------------|
+| Arch Linux  | [![AUR Stable](https://img.shields.io/badge/AUR-stable-cyan?logo=arch-linux&logoColor=white)](https://aur.archlinux.org/packages/pulsemeeter/)<br>[![AUR Git](https://img.shields.io/badge/AUR-pulsemeeter--git-red?logo=arch-linux&logoColor=white)](https://aur.archlinux.org/packages/pulsemeeter-git/) |
+| Mageia      | [![Mageia](https://img.shields.io/badge/Mageia-Cauldron-blue?logo=mageia&logoColor=white)](https://madb.mageialinux-online.org/show?distribution=cauldron&architecture=x86_64&rpm=pulsemeeter&repo=&group=&page=) |
+| Nix         | [![Nix](https://img.shields.io/badge/Nix-Unstable-blue?logo=nixos&logoColor=white)](https://search.nixos.org/packages?channel=unstable&show=pulsemeeter&from=0&size=50&sort=relevance&type=packages&query=pulsemeeter) |
 
 
 ## Arch/Manjaro
