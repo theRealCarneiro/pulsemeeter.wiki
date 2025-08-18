@@ -42,13 +42,13 @@ All dependencies are pulled when downloading from the [AUR](https://aur.archlinu
 ## Ubuntu/Linux Mint/Debian/Pop OS (apt based)
 ```sh
 sudo apt update
-sudo apt install gir1.2-gtk-3.0 gir1.2-ayatanaappindicator3-0.1 python3-pydantic python3-gi python3-pip git 
+sudo apt install gir1.2-gtk-4.0 gir1.2-ayatanaappindicator3-0.1 python3-pydantic python3-gi python3-pip git 
 ```
 
 ## Fedora (dnf based)
 ```sh
 sudo dnf update
-sudo dnf install -y gtk3 ayatana-appindicator3 gobject-introspection python3-pydantic python3-gobject python3-pip git
+sudo dnf install -y gtk4 ayatana-appindicator3 gobject-introspection python3-pydantic python3-gobject python3-pip git
 ```
 
 ---
