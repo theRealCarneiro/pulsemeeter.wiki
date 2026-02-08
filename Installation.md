@@ -119,19 +119,6 @@ Or use pipx for automatically managing the venv:
 pipx install pulsemeeter
 ```
 
-### Build from nightly source
-
-```diff
-- Warning: These are development versions and may include bugs!
-```
-
-```sh
-git clone https://github.com/theRealCarneiro/pulsemeeter.git
-cd pulsemeeter
-git checkout nightly
-pip install .
-```
-
 ## Uninstall
 
 ```sh
