@@ -50,6 +50,29 @@ sudo dnf update
 sudo dnf install -y gtk4 gobject-introspection python3-pydantic python3-gobject python3-pip git
 ```
 
+## Nix/Nixos
+
+### Nixpkgs package
+The nixpkgs repository already contains the `pulsemeeter` [package](https://search.nixos.org/packages?channel=26.05&query=pulsemeeter#show=pulsemeeter). You can add `pkgs.pulsemmeter` to your package list.
+
+### Flakes
+This repository has a nix flake, which allows for temporary runs with
+```
+nix run github:theRealCarneiro/pulsemeeter
+``` 
+
+To install it to your system, add
+```nix
+pulsemeeter = {
+    url = "github:theRealCarneiro/pulsemeeter";
+    inputs.nixpkgs.follows = "nixpkgs";
+};
+```
+to the `inputs` of your flake then add it to your package list with 
+```
+inputs.pulsemeeter.packages.${pkgs.stdenv.system}.default
+```
+
 ---
 
 # Installation
@@ -59,9 +82,9 @@ Some Linux distributions already provide Pulsemeeter as a package in their offic
 
 | Distro      | Package                                                                                                          |
 |-------------|------------------------------------------------------------------------------------------------------------------|
-| Arch Linux  | [![AUR Stable](https://img.shields.io/badge/AUR-stable-cyan?logo=arch-linux&logoColor=white)](https://aur.archlinux.org/packages/pulsemeeter/)<br>[![AUR Git](https://img.shields.io/badge/AUR-pulsemeeter--git-red?logo=arch-linux&logoColor=white)](https://aur.archlinux.org/packages/pulsemeeter-git/) |
+| Arch Linux  | [![AUR Stable](https://img.shields.io/badge/AUR-pulsemeeter-cyan?logo=arch-linux&logoColor=white-linux&logoColor=white)](https://aur.archlinux.org/packages/pulsemeeter/)<br>[![AUR Git](https://img.shields.io/badge/AUR-pulsemeeter--git-red?logo=arch-linux&logoColor=white)](https://aur.archlinux.org/packages/pulsemeeter-git/) |
 | Mageia      | [![Mageia](https://img.shields.io/badge/Mageia-Cauldron-blue?logo=mageia&logoColor=white)](https://madb.mageialinux-online.org/show?distribution=cauldron&architecture=x86_64&rpm=pulsemeeter&repo=&group=&page=) |
-| Nix         | [![Nix](https://img.shields.io/badge/Nix-Unstable-blue?logo=nixos&logoColor=white)](https://search.nixos.org/packages?channel=unstable&show=pulsemeeter&from=0&size=50&sort=relevance&type=packages&query=pulsemeeter) |
+| Nix         | [![Nix](https://img.shields.io/badge/Nix-Stable-blue?logo=nixos&logoColor=white)](https://search.nixos.org/packages?channel=unstable&show=pulsemeeter&from=0&size=50&sort=relevance&type=packages&query=pulsemeeter) |
 
 
 ## Arch/Manjaro
