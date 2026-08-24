@@ -3,12 +3,13 @@
     - [Dependencies](#dependencies)
     - [Make dependencies](#make-dependencies)
     - [Python dependencies](#python-dependencies)
-    - [Arch/Manjaro](#archmanjaro)
+    - [Arch/Arch-Based](#archarch-based)
     - [Ubuntu (apt based)](#ubuntu-apt-based)
     - [Fedora](#fedora)
 - **[Installation](#installation)**
     - [Distro Packages](#distro-packages)
-    - [Arch](#archmanjaro-1)
+    - [Arch/Arch-Based](#archarch-based-1)
+    - [Nix/NixOS](#nixnixos)
     - [Manual/Git zip install](#build-zipapp-from-source-recommended-for-non-technical-users)
     - [Manual/Git install](#Build-from-source)
     - [Pypi install](#pypi)
@@ -18,42 +19,40 @@
 
 # Installing Dependencies
 
-## Dependencies
+### Dependencies
  - python3
  - gobject-introspection
  - pipewire-pulse
 
-## Make Dependencies
+### Make Dependencies
  - pip
  - make
  - git
 
-## Python dependencies
+### Python dependencies
 Pip will automatically install these dependencies for you 
  - [pulsectl](https://pypi.org/project/pulsectl)
  - [pulsectl_asyncio](https://pypi.org/project/pulsectl_asyncio)
  - [pydantic](https://pypi.org/project/pydantic/)
  - [pygobject](https://pypi.org/project/PyGObject/)
 
-## Arch/Manjaro
+### Arch/Arch-Based
 All dependencies are pulled when downloading from the [AUR](https://aur.archlinux.org/packages/pulsemeeter-git)
 
-## Ubuntu/Linux Mint/Debian/Pop OS (apt based)
+### Ubuntu/Linux Mint/Debian/Pop OS (apt based)
 ```sh
 sudo apt update
 sudo apt install gir1.2-gtk-4.0 python3-pydantic python3-gi python3-pip git 
 ```
 
-## Fedora (dnf based)
+### Fedora (dnf based)
 ```sh
 sudo dnf update
 sudo dnf install -y gtk4 gobject-introspection python3-pydantic python3-gobject python3-pip git
 ```
----
 
 # Installation
 
-## Distro packages
 Some Linux distributions already provide Pulsemeeter as a package in their official or community repositories:
 
 | Distro      | Package                                                                                                          |
@@ -63,8 +62,14 @@ Some Linux distributions already provide Pulsemeeter as a package in their offic
 | Nix         | [![Nix](https://img.shields.io/badge/Nix-Stable-blue?logo=nixos&logoColor=white)](https://search.nixos.org/packages?channel=unstable&show=pulsemeeter&from=0&size=50&sort=relevance&type=packages&query=pulsemeeter) |
 
 
-## Arch/Manjaro
+## Arch/Arch-based
 Two packages are available in the AUR [pulsemeeter-git](https://aur.archlinux.org/packages/pulsemeeter-git/) and [pulsemeeter](https://aur.archlinux.org/packages/pulsemeeter/).
+```
+yay -S pulsemeeter
+```
+```
+paru -S pulsemeeter
+```
 
 ## Nix/Nixos
 
@@ -91,7 +96,7 @@ inputs.pulsemeeter.packages.${pkgs.stdenv.system}.default
 
 ## Any distro
 
-### Build into single binary from source (recommended for non technical users)
+### Build into single binary from source (**Recommended**)
 A very straightforward way to install pulsemeeter is using the `makefile`, it builds a zip build of the application with most python dependencies already bundled:
 ```sh
 git clone https://github.com/theRealCarneiro/pulsemeeter.git
